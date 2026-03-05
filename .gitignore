@@ -1,0 +1,16 @@
+AppData/
+Contacts/
+Downloads/
+Favorites/
+Links/
+Music/
+OneDrive/
+Saved Games/
+Searches/
+Videos/
+NTUSER.DAT*
+ntuser.*
+IntelGraphicsProfiles/
+*.xlsx
+*.blf
+*.regtrans-ms
